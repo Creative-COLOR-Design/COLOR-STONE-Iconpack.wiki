@@ -38,5 +38,5 @@ Support Launchers :
 
 # Good Launcher.
 
-【 👉 Lawnchair Launcher 🎨】
+【 👉 [Lawnchair Launcher] (https://github.com/LawnchairLauncher/lawnchair) 🎨】
 
