@@ -35,6 +35,12 @@ Support Launchers :
 • Xperia Home Launcher (Only support SONY phone with some old version.)
 
 ---
+
+【 👉 NOTICE : 🎨】
+Some brands of mobile phones can't change the default launcher.👌
+Some brands of mobile phones can only use their Theme to modify icons.
+
+---
 ---
 ---
 
