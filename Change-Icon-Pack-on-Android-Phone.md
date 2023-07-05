@@ -1,7 +1,9 @@
-How to change the Icon Pack on Android Phone.
+# How to change the Icon Pack on Android Phone.
 
 【 👉 NOTICE : 🎨】
 Please install desktop launcher to use the icon pack.👌
+
+---
 
 Support Launchers :
 • It‘s also support on some other launcher.
@@ -31,4 +33,6 @@ Support Launchers :
 • TSF Launcher
 • Unicon Pro
 • Xperia Home Launcher (Only support SONY phone with some old version.)
+
+---
 
