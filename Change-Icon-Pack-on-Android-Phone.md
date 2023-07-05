@@ -1,1 +1,34 @@
 How to change the Icon Pack on Android Phone.
+
+【 👉 NOTICE : 🎨】
+Please install desktop launcher to use the icon pack.👌
+
+Support Launchers :
+• It‘s also support on some other launcher.
+• Action Launcher
+• ADW Launcher
+• Adwex
+• Apex Launcher
+• Atom Launcher
+• Aviate Launcher
+• Go Launcher
+• Holo
+• Holoics
+• KK Launcher
+• Lg Home
+• Lawnchair
+• Lineageos
+• Lucid Launcher
+• Mini Launcher
+• Next Launcher
+• Niagara
+• Nova
+• Posidon
+• S Launcher
+• Smart
+• Smartpro
+• Solo Launcher
+• TSF Launcher
+• Unicon Pro
+• Xperia Home Launcher (Only support SONY phone with some old version.)
+
