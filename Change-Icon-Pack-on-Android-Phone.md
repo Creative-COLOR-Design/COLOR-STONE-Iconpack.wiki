@@ -44,5 +44,7 @@ Support Launchers :
 
 Lawnchair is a free, open-source home app for Android. 
 
-Lawnchair applies to [COLOR STONE Iconpack](https://github.com/Creative-COLOR-Design/COLOR-STONE-Iconpack) apps and [Blueprint.](https://github.com/jahirfiquitiva/Blueprint) Icon Pack apps.
+Lawnchair Launcher is excellent for [COLOR STONE Iconpack](https://github.com/Creative-COLOR-Design/COLOR-STONE-Iconpack) apps and [Blueprint](https://github.com/jahirfiquitiva/Blueprint) Icon Pack apps.
+
+You can download the free app on their GitHub Releases.[Lawnchair Launcher](https://github.com/LawnchairLauncher/lawnchair/releases).
 
