@@ -35,6 +35,8 @@ Support Launchers :
 • Xperia Home Launcher (Only support SONY phone with some old version.)
 
 ---
+---
+---
 
 # Good Launcher.
 
