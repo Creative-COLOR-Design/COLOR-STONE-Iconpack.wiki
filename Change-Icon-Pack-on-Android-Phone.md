@@ -1,4 +1,4 @@
-# How to change the Icon Pack on Android Phone.
+# How to change the Icon Pack on Android Phone.🎁
 
 【 👉 NOTICE : 🎨】
 Please install desktop launcher to use the icon pack.👌
@@ -38,15 +38,15 @@ Support Launchers :
 
 【 👉 NOTICE : 🎨】
 
-Some brands of mobile phones can't change the default launcher.👌
+Some brands of mobile phones can not be changed the default launcher.👌
 
-Some brands of mobile phones can only use their Theme to modify icons.
+Some brands of mobile phones can be use their Theme only. ( Maybe you can not use the Icon Pack apps. And you can only use their Theme to modify icons.)💎
 
 ---
 ---
 ---
 
-# Good Launcher.
+# Good Launcher.🎨
 
 【 👉 [Lawnchair Launcher](https://github.com/LawnchairLauncher/lawnchair) 🎨】
 
