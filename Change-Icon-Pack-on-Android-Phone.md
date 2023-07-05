@@ -40,3 +40,6 @@ Support Launchers :
 
 【 👉 [Lawnchair Launcher](https://github.com/LawnchairLauncher/lawnchair) 🎨】
 
+---
+
+Lawnchair is a free, open-source home app for Android. 
